@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+    <div class="page">
+        <!-- Header -->
+        <header>
+            <div class="logo">Pure<span>Slider</span></div>
+            <div class="slide-counter">
+                <strong id="current-slide">01</strong> 
+                <span>/</span>
+                <span id="total-slides">05</span>
+            </div>
+        </header>
+
+        <!-- slider Section -->
+        <div class="slider-section" id="sliderSection">
+
+            <!-- Progress Bar -->
+            <div class="progress-bar" id="progressBar"></div>
+
+            <!-- Slides Track -->
+            <div class="slides-track" id="slidesTrack">
+
+                <!-- Slide 1 -->
+                <div class="slide active" data-index="0">
+                    <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80')"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="slide-tag">Nature · Mountains</div>
+                        <h2 class="slide-title">Where the Mountains <br /> Meet the Sky</h2>
+                        <p class="slide-desc">Towering peaks and serene valleys create a breathtaking landscape.</p>
+                        <button class="slide-btn">Explore More <span class="arrow">→</span></button>
+                        <div class="slider-number">01</div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide" data-index="1">
+                    <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1600&q=80')"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="slide-tag">Nature · Forest</div>
+                        <h2 class="slide-title">Enchanted Forests <br /> Full of Mysteries</h2>
+                        <p class="slide-desc">Lush greenery and hidden trails invite you to explore the unknown.</p>
+                        <button class="slide-btn">Discover Now <span class="arrow">→</span></button>
+                        <div class="slider-number">02</div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide" data-index="2">
+                    <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1600&q=80')"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="slide-tag">Nature · Beach</div>
+                        <h2 class="slide-title">Sunset Beaches <br /> Where Time Stands Still</h2>
+                        <p class="slide-desc">Golden sands and vibrant sunsets create a perfect escape from reality.</p>
+                        <button class="slide-btn">Book Your Trip <span class="arrow">→</span></button>
+                        <div class="slider-number">03</div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="slide" data-index="3">
+                    <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80')"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="slide-tag">Nature · Ocean</div>
+                        <h2 class="slide-title">Ocean Waves <br /> A Symphony of Nature</h2>
+                        <p class="slide-desc">The rhythmic sound of waves and endless horizon create a soothing atmosphere.</p>
+                        <button class="slide-btn">Experience Now <span class="arrow">→</span></button>
+                        <div class="slider-number">04</div>
+                    </div>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="slide" data-index="4">
+                    <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1600&q=80')"></div>
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <div class="slide-tag">Nature · Desert</div>
+                        <h2 class="slide-title">Desert Dunes <br /> A Sea of Sand</h2>
+                        <p class="slide-desc">Endless dunes and golden horizons create a mesmerizing landscape of solitude.</p>
+                        <button class="slide-btn">Discover More <span class="arrow">→</span></button>
+                        <div class="slider-number">05</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Previous and Next Buttons -->
+            <button class="nav-btn" id="prevBtn" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button class="nav-btn" id="nextBtn" aria-label="Next slide">
+                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+
+        </div>
+
+            <!-- Footer: Dots + Thumbnails -->
+            <footer>
+             <div class="dots" id="dots"></div>
+                 <div class="thumbs" id="thumbs"></div>
+            </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
